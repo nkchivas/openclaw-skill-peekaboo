@@ -1,0 +1,14 @@
+{
+  "name": "peekaboo",
+  "version": "1.0.0",
+  "description": "Capture and automate macOS UI with the Peekaboo CLI.",
+  "author": "OpenClaw Team",
+  "license": "MIT",
+  "created": "2026-02-23T11:46:00.697936",
+  "type": "system-skill",
+  "files": [
+    "SKILL.md"
+  ],
+  "file_count": 1,
+  "source": "OpenClaw Official"
+}
